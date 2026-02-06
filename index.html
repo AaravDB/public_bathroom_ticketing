@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Washroom Ticketing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Public Washroom Ticketing</h1>
+
+    <h3>Select Washroom</h3>
+    <div class="buttons">
+        <button class="washroom" onclick="selectWashroom('male', this)">Male</button>
+        <button class="washroom" onclick="selectWashroom('female', this)">Female</button>
+        <button class="washroom" onclick="selectWashroom('disabled', this)">Disabled</button>
+    </div>
+
+    <h3>Select Use Case</h3>
+    <div class="buttons">
+        <button class="usecase" onclick="recordUse('pee',2)">Pee ₹2</button>
+        <button class="usecase" onclick="recordUse('poo',10)">Poo ₹10</button>
+        <button class="usecase" onclick="recordUse('wash',1)">Wash ₹1</button>
+    </div>
+
+    <button class="control" onclick="closeShop()">Close Shop</button>
+
+    <div class="dashboard">
+
+    <div class="card">
+        <h3>Use Case Summary</h3>
+        <div class="row"><span>Pee</span><span id="pee">0</span></div>
+        <div class="row"><span>Poo</span><span id="poo">0</span></div>
+        <div class="row"><span>Wash</span><span id="wash">0</span></div>
+    </div>
+
+    <div class="card">
+        <h3>Washroom Summary</h3>
+        <div class="row"><span>Male</span><span id="male">0</span></div>
+        <div class="row"><span>Female</span><span id="female">0</span></div>
+        <div class="row"><span>Disabled</span><span id="disabled">0</span></div>
+    </div>
+
+    <div class="card total">
+        <h3>Total Earnings</h3>
+        <div class="amount">₹<span id="total">0</span></div>
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
